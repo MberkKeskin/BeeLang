@@ -1,0 +1,2 @@
+OgrenimArisi/data/tokenized/*.arrow filter=lfs diff=lfs merge=lfs -text
+OgrenimArisi/data/backup/tokenized/*.arrow filter=lfs diff=lfs merge=lfs -text
