@@ -1,0 +1,13 @@
+/arf/home/teknogrp6u3/miniforge3/envs/tf-training/bin/python
+Python 3.10.18
+PyTorch 2.8.0+cu128 CUDA 12.8
+>> CUDA device 0: NVIDIA H200
+>> Loading BASE on cuda:0 (dtype=bf16): meta-llama/Llama-3.1-8B
+>> Loading tokenizer
+>> Loading LoRA from: /arf/scratch/teknogrp6/llama31/finalfinalfinalfinalfinalfinal/checkpoint-12500
+>> Merging (merge_and_unload) on-device...
+>> Saving merged model to: /arf/scratch/teknogrp6/merged_model (safetensors, shard=40GB)
+
+[DONE] Merge complete.
+- Output: /arf/scratch/teknogrp6/merged_model
+- Files: model*.safetensors (+ index if sharded), config.json, tokenizer files

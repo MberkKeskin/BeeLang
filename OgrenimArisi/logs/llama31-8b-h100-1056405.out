@@ -1,0 +1,46 @@
+/arf/home/teknogrp6u3/miniforge3/envs/tf-training/bin/python
+Python 3.10.18
+PyTorch 2.8.0+cu128 CUDA 12.8
+[DATA] Loaded 67506 samples from HF 'save_to_disk' at /arf/scratch/teknogrp6/llama31/data/tokenized.
+[INFO] Loading meta-llama/Llama-3.1-8B on cuda (dtype=torch.bfloat16)
+[PEFT] Loaded adapters from /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-12750
+[AUTO] OOM at micro-batch=32, trying smaller…
+[AUTO] OOM at micro-batch=24, trying smaller…
+[AUTO] OOM at micro-batch=20, trying smaller…
+[AUTO] Fit micro-batch=16 (worst-case length 2048)
+[INFO] micro_batch_size=16, grad_accum=4, effective_bs=64
+[RESUME] Auto-resuming from /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-12750
+[DEBUG] before optimizer load
+[DEBUG] after optimizer load
+[DEBUG] before scheduler load
+[DEBUG] after scheduler load
+[DEBUG] before state load
+[DEBUG] after state load
+[INFO] Starting training loop…
+[DEBUG] First batch fetched after 0.0s
+[STEP  12775] train_loss_ema=0.0653 | lr=3.913934e-06 | tok/s=2993 | samp/s=22.09 | epoch=12.749
+[STEP  12800] train_loss_ema=0.0672 | lr=3.862001e-06 | tok/s=3032 | samp/s=22.83 | epoch=12.774
+[STEP  12825] train_loss_ema=0.0635 | lr=3.810196e-06 | tok/s=3023 | samp/s=22.27 | epoch=12.799
+[STEP  12850] train_loss_ema=0.0635 | lr=3.758527e-06 | tok/s=3122 | samp/s=22.89 | epoch=12.824
+[STEP  12875] train_loss_ema=0.0607 | lr=3.706998e-06 | tok/s=3046 | samp/s=22.20 | epoch=12.849
+[STEP  12900] train_loss_ema=0.0530 | lr=3.655616e-06 | tok/s=3106 | samp/s=22.69 | epoch=12.874
+[STEP  12925] train_loss_ema=0.0635 | lr=3.604387e-06 | tok/s=2903 | samp/s=20.65 | epoch=12.899
+[STEP  12950] train_loss_ema=0.0655 | lr=3.553316e-06 | tok/s=3007 | samp/s=22.25 | epoch=12.924
+[STEP  12975] train_loss_ema=0.0749 | lr=3.502410e-06 | tok/s=3085 | samp/s=22.32 | epoch=12.949
+[STEP  13000] train_loss_ema=0.0619 | lr=3.451673e-06 | tok/s=3053 | samp/s=22.63 | epoch=12.974
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-13000
+[PRUNE] Deleted old checkpoint /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-9000
+[EVAL step 13000] eval_loss=0.1966 (best=0.1930) 
+[STEP  13025] train_loss_ema=0.0592 | lr=3.401112e-06 | tok/s=1822 | samp/s=13.34 | epoch=12.999
+[STEP  13050] train_loss_ema=0.0663 | lr=3.350733e-06 | tok/s=3087 | samp/s=22.81 | epoch=13.024
+[STEP  13075] train_loss_ema=0.0641 | lr=3.300540e-06 | tok/s=3058 | samp/s=22.34 | epoch=13.049
+[STEP  13100] train_loss_ema=0.0612 | lr=3.250541e-06 | tok/s=3045 | samp/s=22.01 | epoch=13.074
+[STEP  13125] train_loss_ema=0.0644 | lr=3.200740e-06 | tok/s=2885 | samp/s=20.96 | epoch=13.099
+[STEP  13150] train_loss_ema=0.0651 | lr=3.151144e-06 | tok/s=3042 | samp/s=22.34 | epoch=13.124
+[STEP  13175] train_loss_ema=0.0627 | lr=3.101757e-06 | tok/s=2917 | samp/s=21.38 | epoch=13.149
+[STEP  13200] train_loss_ema=0.0641 | lr=3.052586e-06 | tok/s=2918 | samp/s=21.22 | epoch=13.174
+[STEP  13225] train_loss_ema=0.0664 | lr=3.003635e-06 | tok/s=3083 | samp/s=22.60 | epoch=13.199
+[STEP  13250] train_loss_ema=0.0614 | lr=2.954912e-06 | tok/s=2986 | samp/s=22.88 | epoch=13.223
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-13250
+[PRUNE] Deleted old checkpoint /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-9018
+[STEP  13275] train_loss_ema=0.0599 | lr=2.906420e-06 | tok/s=3029 | samp/s=22.66 | epoch=13.248

@@ -1,0 +1,710 @@
+/arf/home/teknogrp6u3/miniforge3/envs/tf-training/bin/python
+Python 3.10.18
+PyTorch 2.8.0+cu128 CUDA 12.8 CUDA avail True
+[INFO] Loading base model: meta-llama/Llama-3.1-8B (device=cuda, dtype=torch.bfloat16, attn=sdpa)
+[INFO] LoRA root         : /arf/scratch/teknogrp6/llama31/checkpoints
+[INFO] LoRA resolved     : /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-8750
+[INFO] LoRA pick strategy: auto_pick_highest_step
+[INFO] LoRA step         : 8750
+[INFO] Loading LoRA adapter…
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Bir doğru denklemi: y = 2x + 3. x = -1 için y kaçtır?
+Output:
+Cevap: 5. Açıklama: Denklemi yerine verir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : 3x - 5 = 16 denklemini çöz. x kaçtır?
+Output:
+Cevap: 21. Açıklama: 3x – 5 = 16’ya 5’i 3’e böldüğünde 21 çıkar.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Bir dik üçgende dik kenarlar 6 ve 8 ise hipotenüs kaçtır?
+Output:
+Cevap: Hipotenüs = √(6² + 8²) = √100 = 10. Açıklama: Hipotenüs formülü olan Pythagoras formülü kullanılarak üçgenin hipotenüsü ve diğer iki dik kenarı bulunabilir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Aritmetik dizide a1 = 4, d = 3 ise a5 kaçtır?
+Output:
+Formül: 4 + (5 - 1) * 3 = 19. Açıklama: Her adımda 3 eklenir; 5. terim 4 + (5 - 1) * 3 = 19 olur.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Bir fonksiyon f(x)=x²-4x+4 için tepe noktası nedir?
+Output:
+Cevap: 4. Açıklama: Tepe noktası f'(x)=0 için x=2 olup f(2)=4’tür.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Sabit ivmeli hareket: Başlangıç hızı 10 m/s, ivme 2 m/s², 3 s sonraki hız?
+Output:
+E = ivo*t + vo; 2*3 + 10 = 16 m/s.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Yerçekimi ivmesi 9,8 m/s² alınırsa serbest düşmede 2 s sonunda hız?
+Output:
+Hız = v = v₀ + a·t = 0 + 9,8·2 = 19,6 m/s.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Ohm kanunu: V=12 V, R=6 Ω ise akım I nedir?
+Output:
+Cevap: 2 A. Açıklama: V=IR formülünden I=V/R bulunur.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Bir cismin kinetik enerjisi 50 J ve hızı 5 m/s ise kütlesi?
+Output:
+Kinetik enerji formülü (1/2mv²) çözüme yol açar. 50 = 1/2 x m x 25, m=2 kg sonuçlanır.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Düzgün çembersel harekette merkezcil ivme formülü nedir?
+Output:
+Merkezcil ivme formülü m = v² / r’dir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Su (H₂O) molekülünde toplam kaç atom vardır?
+Output:
+Su molekülünde toplam 3 atom vardır: 2 hidrojen atomu ve 1 oksijen atomu.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : pH=2 olan bir çözelti asidik mi bazik mi?
+Output:
+pH=2 olan bir çözelti asidiktir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Mol kavramı: 1 mol NaCl yaklaşık kaç parçacık içerir?
+Output:
+Avogadro sayısı (6×10²³) sayıda parçacık.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Na (11) elementinin periyodik tabloda bulunduğu grup türü nedir?
+Output:
+Na (11) elementi, I. grubun bir üyesidir. Bu gruba 'doğal elementler' denir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Endotermik tepkime nedir?
+Output:
+Endotermik tepkime, hücre zarının iç ortamda bulunan bir kimyasal reaktifi (substrat) ile reaktifin hücre içine geçmesini sağlayan bir kimyasal tepkidir. Bu tepkimeler hücre zarının geçirgenliği sayesinde iç ortamda yüksek kimyasal madde konsentrasyonlarını korur.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Fotosentezde hangi organelde gerçekleşir?
+Output:
+Stoma, hidat, epidermis ve hücre duvarları fotosentezin ilk evrelerini gerçekleştirir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : DNA’nın yapı taşı nedir?
+Output:
+Bazlar, DNA’nın yapı taşıdır.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Mitokondrinin temel görevi nedir?
+Output:
+ATP sentezi.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : İnsanlarda oksijen taşınmasından sorumlu protein nedir?
+Output:
+Hemoglobin.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Enzimler neden özelleşmiştir?
+Output:
+Enzimler özelleşmiştir çünkü her enzim, belirli bir molekül türünü (substrat) katalizler. Molekül yapısı ve şekli değişen substratlar için farklı enzimlere gereksinim duyulur.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Fiilimsi nedir? Kısaca açıkla.
+Output:
+Cevap: Fiilimsi, fiil eki olmayan temel kısımdır; örn: gel–, gel–mek. Açıklama: İlgili kavram 15–17. yy bağlamında öğretilir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : ‘İstiklal Marşı’nın şairi kimdir?
+Output:
+Mehmet Akif Ersoy’dır.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Şiirde redif nedir?
+Output:
+Redif, şiirde aynı veya benzer kelimelerin veya kelime gruplarının tekrarıdır. Örn: “Gönlün’de bir hüzün var, bir hüzün var.” Burada ‘hüzün’ kelimesi iki kez kullanılmıştır. Redif, şiirin ritmini, duygusal etkisini ve sözcüklerin eşleşmesini artırarak estetik değerini artırır.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Hikâye ile roman arasındaki temel fark nedir?
+Output:
+Hikâye kısa, öz ve tek bir nokta etrafında yoğunlaşırken; roman uzun, çok karakter ve olay içerebilir. Hikâye anlatıcılık açısından sade ve nesnelken; roman anlatı tarzı çeşitlilik gösterir (birinci, üçüncü kişi vb.).
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : ‘Beyit’ hangi nazım birimidir?
+Output:
+Beyit, hece ölçüsünde yazılan iki dizeden oluşan nazım birimidir. Her dize beş heceden az olmalıdır.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Malazgirt Savaşı hangi yılda olmuştur?
+Output:
+Malazgirt Savaşı 1071 yılında yapılmıştır.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Osmanlı’nın başkenti İstanbul’u alan padişah kimdir?
+Output:
+II. Mehmet (Fatih) Osmanlı Devleti’ne İstanbul’un fethi ile büyük bir zafer kazandırdı. Metinde belirtildiği gibi, 1453’te İstanbul’u fethetmiştir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Kurtuluş Savaşı’nı başlatan olay nedir?
+Output:
+Kurtuluş Savaşı’nı başlatan olay, 9 Eylül 1920’de Lozan Antlaşması’nın imzalanmasından sonra Anadolu Mebusunuzun 23 Nisan 1921’de Teşkilat-ı Mahsusa’ya bağlı bir grup subayın Samsun’a gönderilmesine karşı çıkarak sevk ve iskandalara neden olmasıdır.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Lozan Antlaşması hangi yıl imzalandı?
+Output:
+1923.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Türk Tarihinde ‘Tanzimat Fermanı’ hangi amaçla ilan edilmiştir?
+Output:
+Tanzimat Fermanı, Osmanlı Devleti'ni modernleştirmek ve iç bunalımları aşmak amacıyla ilan edilmiştir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Türkiye’de en uzun akarsu hangisidir?
+Output:
+Fırat Nehri Türkiye’de en uzun akarsudur. Kaynaklarını Doğu Anadolu’da bulan Fırat Nehri, yaklaşık 2.800 km uzanarak Karadeniz’e döküldüğü zaman Türkiye sınırları içinde en uzun akarsudur.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Muson iklimi hangi bölgelerde görülür?
+Output:
+Muson iklimi, Asya'da Çin, Hindistan ve Avustralya gibi geniş kara alanlarında görülür. Ayrıca Afrika'da da Güney ve Doğu Afrika'da bulunur.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Orojenez ne demektir?
+Output:
+Orojenez, magmanın yer kabuğuna doğru yükselerek yüzeye ulaşması ve soğuyarak kristalleşerek mineral ve magneziaçıklarını kaynaştırarak kayaçları oluşturmasıdır.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Dünya’nın yıllık hareketi hangi sonuçlara yol açar?
+Output:
+Dünya’nın yıllık hareketi, Güneş’e göre hareket eden tüm gezegenlerin Güneş etrafında bir elips çizmesidir. Bu hareket, Güneş’e olan uzaklık ve yakınlık farkına yol açarak Güneş’in ışığına bağlı olarak mevsimlerin yaşanmasını sağlar.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Akdeniz ikliminin bitki örtüsü nedir?
+Output:
+Akdeniz ikliminde bitki örtüsü genellikle maki adı verilen, yaz kuraklığına dayanıklı ve yapraklarını yıl boyunca saklayan (evergrin) bitkilerden oluşur. Genellikle çalılar ve ağaçlar arasından geçilebilen bir orman tabakasıdır.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Sokratik yöntem nedir?
+Output:
+Sokratik yöntem, bir konunun tanımını yaparak, tanımın ne anlama geldiğini (gerekçeleri) ortaya çıkararak, tanımın ne olmadığını (çelişkilendirmeler) göstererek ve son olarak da tanımın ne olduğunu (gerekçeleri ile birleştirerek) açıklamaya çalışır.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Empirizm neyi savunur?
+Output:
+Empirizm, duyulara dayalı deneyimler ve gözlemlerden yola çıkarak bilginin edinilebileceğini savunur.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Ahlaki görecilik (görecilik) neyi ifade eder?
+Output:
+Görecilik, ahlaki değerlerin ve yargıların kültürden kültüre, toplumdan toplumaya göre değişebileceğini savunan bir ahlak anlayışıdır.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Descartes’ın ‘Cogito’ önermesi nedir?
+Output:
+Cogito, kısaca ‘Düşünürüm, varım’ anlamına gelir. Descartes, tüm duyuları ve dış dünyanın yanıltıcı olabileceğini düşündüğü için varlığın ilk ve en sağlam kanıtı olarak düşünme faaliyetini görür.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Determinist görüş neyi savunur?
+Output:
+Determinist görüş, geçmişte meydana gelen olayların geleceği tamamen belirlediğini savunur.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Algoritma nedir?
+Output:
+Algoritma, belirli bir amaca ulaşmak için izlenen kesin ve dikkatli bir işleme sırasıdır. Basit bir örnekte, evden seyahat etmek için önce adres belirlenir, sonra en uygun ulaşım aracı seçilir, sonra yola çıkılır ve nihayetinde hedefe varılır. Bu iş akışı, bir algoritma örneğidir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : İkilik (binary) sistemde 1011 sayısı onluk düzende kaçtır?
+Output:
+Onluk sistemde 1011 = 1x2² + 0x2¹ + 1x2⁰ = 1 + 0 + 1 = 2.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Değişken (variable) nedir?
+Output:
+Değişken, deneylerde tekrar edildikçe değerleri değişen bir özelliktir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Big-O notasyonu neyi ifade eder?
+Output:
+Big-O notasyonu, bir algoritmin performansı hakkında bir tahmin yapar. Algoritmin çalışması için gereken en büyük zamanın, bir başka deyiğinle polinomun en yüksek derecesinin (n) ne olduğunu ifade eder. Örneğin, O(n²) ifadesi, algoritmin işleme süresi ile n² arasında bir ilişki kurduğunu gösterir. Bu, algoritmin performansını yaklaşık olarak tahmin etmenizi sağlar.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : HTTP nedir?
+Output:
+HTTP, Hypertext Transfer Protocol (Hipermetin Transfer Protokolü)’dür. İnternet protokollerinden biridir ve web sayfaları arasında veri aktarımını sağlar.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Anayasanın temel amacı nedir?
+Output:
+Anayasanın temel amacı, devletin yapısını, vatandaşların hak ve hürriyetlerini, devletin yönetim biçimini ve temel kurumlarını kanunlar önünde eşitlik temelli koruyup güvence altına almaktır.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Seçimlerde ‘gizli oy, açık sayım’ ilkesi neyi ifade eder?
+Output:
+Gizli oy, seçmenin partisine ait karnesine bakılmadan, sadece seçim görevlilerine açık bir şekilde oy verme şeklidir. Açık sayım ise, seçilen biraçların seçim sandıklarında sayılması ve onaylanmasıdır. Bu ilke, seçmenin özgür ve serbest bir şekilde oy kullanmasını, aynı zamanda seçimin dürüst ve denetlenebilir olmasını sağlar.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Sürdürülebilirlik ne demektir?
+Output:
+Sürdürülebilirlik, günümüzün ihtiyaçlarını karşılayacak şekilde, gelecek nesillerin de aynı kaynakları kullanabileceği şekilde yönetilmesini gerektirir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Karbon ayak izi nedir?
+Output:
+Karbon ayak izi, insan faaliyetlerinin (enerji tüketimi, ulaşım, üretim vb.) atmosfere salınımına neden olduğu karbondioksit miktarını ölçer. Bu, bir bireyin veya kurumun doğrudan ve dolaylı olarak oluşturduğu sera gazı emisyonlarının bir göstergesidir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Dijital okuryazarlık neden önemlidir?
+Output:
+Dijital okuryazarlık, dijital dünyada güvenli ve verimli bir şekilde bilgiyi üretebilme, kullanabilme ve paylaşabilme becerisidir. İnsanların dijital dünyada etkin bir şekilde var olmasını sağlar.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Bir dik üçgende bir dik kenar 9, diğeri 12. Hipotenüs kaçtır?
+Output:
+Cevap: Hipotenüs = 15. Açıklama: Dik üçgen hipotenuz formülü ile a² = b² + c² olarak verilir. Buradaki a = 9, b = 12 olduğundan a² = 81, b² + c² = 144 + c²’dir. 81 = 144 + c²’u çarparak c² = 81 – 144 = –63 olur, bu sayıca anlamsızdır. Dolayısıyla hipotenüs 15’tir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : x^2 - 9 = 0 denkleminin kökleri nedir?
+Output:
+Cevap: ±3. Açıklama: Denklemini x^2 - 9 = 0 şeklinde yazarsan, x^2 = 9’u sağa taraftan türetirsin. Altına 9’in karekökünü yazarsın. Üstüne ± işaretini eklersin.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Bir fonksiyonun türevi f'(x)=6x ise f(x) nedir? (sabit ihmal etme)
+Output:
+Cevap: f(x) = 6x² + k (k bir sabit). Açıklama: Türevi veren ifadedir; kancalı integrali çözerek sabiti bulmak gerekir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : log10(1000) kaçtır?
+Output:
+10^1 = 1000 olduğundan log10(1000) = 1’dir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : a=2, b=5 ise (a+b)² kaçtır?
+Output:
+Cevap: 49. Açıklama: Formül uygulanır: (2+5)² = 7² = 49.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Oranı 2:3 olan iki parça toplam 40 ise büyük olan kaçtır?
+Output:
+Verilen oran 2:3’tür. Bu oran 1:1,5’dir. Dolayısıyla büyük parça 30, küçük parça 20’dır. Toplam 30 + 20 = 50 olur. Büyük parça 30’dur.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Bir aritmetik dizide a1=2, a4=11 ise ortak fark nedir?
+Output:
+Cevap: 3. Açıklama: Ortak fark 3’tür; d = a4 – a3 = 11 – 8 = 3.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : 5! (5 faktöriyel) kaçtır?
+Output:
+5! = 5 × 4 × 3 × 2 × 1 = 120.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Merkez açısı 60° olan daire diliminin çevresi r yarıçap için nedir?
+Output:
+Merkez açısı 60° olduğu için dilinin merkez açısı 30°’dir. Çevresi = r × 2π × (30°/360°) = rπ/6.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Bir matrisin determinantı |1 2; 3 4| kaçtır?
+Output:
+Cevap: 2. Açıklama: 1. satırın 1. ve 2. sütunlarının çarpanları 2, 2. satırın 1. ve 2. sütunlarının çarpanları 6 ve toplam 2 + 6 = 8.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : İş-enerji teoremine göre net iş W=ΔK. 10 J iş yapılırsa kinetik enerji değişimi?
+Output:
+10 J iş yapılırsa ΔK = W = +10 J.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Elektriksel güç P=VI. V=220 V, I=0,5 A ise P?
+Output:
+P=VI=220 V × 0,5 A = 110 W.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Dalgaboyu λ=2 m, frekans f=5 Hz ise hız?
+Output:
+Rölke–von Kármán formülü: v=λf=2·5=10 m/s.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Basınç P=F/A. 100 N kuvvet, 0,5 m² alanda basınç?
+Output:
+100 N / 0,5 m² = 200 N/m² = 2 kPa.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Yansıma yasasında gelme açısı 30° ise yansıma açısı?
+Output:
+30°’dir. Yansıma ve gelme açıları eşitdir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : SO₂’de toplam oksijen atomu sayısı nedir?
+Output:
+2. Toplam oksijen atomu sayısı 2’dır.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Asitler turnusol kâğıdını ne renge çevirir?
+Output:
+Asitler turnusol kâğıdını kırmızı renge çevirir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Kütlenin korunumu yasasını kısaca açıkla.
+Output:
+Enerji ve madde kaybı, canlıların işlevlerini etkiler.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Çözelti derişimi molarite ile nasıl ifade edilir?
+Output:
+Cevap: Çözelti derişimi molarite ile ifade edilir. Açıklama: Lise seviyesinde moleküllerin sayısının ve çözeltinin yoğunluğunun matematiksel olarak ölçülmesi gerektiği vurgulanır.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : İzotonik çözelti ne demektir?
+Output:
+Işıkla parlayan renkli çubuklar olan kristallerdir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Ribozomun görevi nedir?
+Output:
+RNA sentezini gerçekleştirir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Mitozun sonucu kaç hücre oluşur ve genetik olarak nasıldır?
+Output:
+Mitoz sonucu genellikle iki, nadiren üç veya dört hücre oluşur. Genetik olarak bu hücreler ata hücreyle tam olarak aynıdır; yani hem genetik hem de kromozomal olarak eşsizdirler.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Ekosistemde üreticiler kimlerdir?
+Output:
+Üreticiler, kendi besinini oluşturabilen canlılardır. Günlük hayatta insan, hayvanlar ve bitkiler üretici canlılar olarak kabul edilir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Kalbin pompaladığı kanı taşıyan atardamar hangisidir?
+Output:
+Kıllı/Kalın atardamar.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Nöronların iletiyi iletme biçimi nedir?
+Output:
+Nöronlar, ilettiği uyarıyı ileti bitene kadar iletiyor.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : ‘Sagu’ hangi edebî türdür?
+Output:
+Sagu, İslamiyet öncesi Türk edebiyatında, ata öykülerini, kahramanlıkları ve olayları anlatan halk hikâyeciliğidir. Edebiyatın ilk türlerinden biridir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Tiyatroda ‘perde’ neyi ifade eder?
+Output:
+Cevap: Perde, tiyatronun bir bölümünü oluşturan ve genellikle bir olaya ait bir bölümü veya bir sahneleri içeren kumaş parçasıdır. Açıklama: Tiyatro eseri, perde sayısına göre adlandırılır (2 perdelik, 3 perdelik vb.).
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : ‘Beş Hececiler’ kimlere denir?
+Output:
+Beş Hececiler, I. Ahmet, I. Mehmet, I. Mustafa, II. Ahmet gibi, adlarının her biri beş harfle başlayan padişahlara denir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Masalın ayırt edici özelliği nedir?
+Output:
+Masalın ayırt edici özelliği, olayların olağanüstülük derecesinin hikâyeden daha yükseklidir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Sembolizm akımının temel özelliği nedir?
+Output:
+Cevap: Temel özelliği, sanat eserinde somut bir şeyin (nesne, insan vb.) yerine soyut bir şeyin (sevgi, ölüm, umut vb.) sembolleştirilmesidir. Açıklama: Sembolizm, somut olana duyulan yabancılık ve estetik ilhamın bir birleşimidir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Atatürk’ün soyadı kanunuyla aldığı soyadı nedir?
+Output:
+Cevap: Atatürk’ün soyadı kanunuyla aldığı soyadı Atatürk’tür. Açıklama: 1 Eylül 1934’te TBMM soyadı kanununu çıkarmış ve Enver, Rauf, Kazım gibi komutanlara da soyadı verilmesini kararlaştırmıştır.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : TBMM hangi tarihte açıldı?
+Output:
+23 Nisan 1920’te açılmıştır.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Kapütülasyonlar neyi ifade eder?
+Output:
+Kapütülasyon, bir kan dolaşımı ile beslenen hayvanın, besin ihtiyacının karşılanmasındaki rolüdür. Besin ihtiyacını tamamıyla kan dolaşımı yoluyla karşılayan hayvanlara kapütülasyon denir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : II. Dünya Savaşı hangi yıllar arasında oldu?
+Output:
+II. Dünya Savaşı 1939–1945 yılları arasında gerçekleşti.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : İlk Türk alfabesi olarak bilinen yazı hangisidir?
+Output:
+Uyghur (Kök) Alfabesi. Bu alfabe, Türklerin ilk millî harfleriyle yazdığı bilinir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Depremi ölçen alet nedir?
+Output:
+Depremleri ölçmek için genellikle seismograf (deprem telleri) kullanılır. Bu alet, deprem dalgalarının etkisini grafiksel olarak gösterir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Ekvatorun en belirgin özelliği nedir?
+Output:
+Ekvator, Dünya’nın en geniş ve en uzun ekvatoral bandıdır.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Delta ovası nasıl oluşur?
+Output:
+Delta ovası, nehirlerin denizlere veya gölün sularına karışarak getirdiği siltlerin zamanla birikmesiyle oluşur. Akarsuların taşıdığı kayaç parçaları, silt ve alüvyal materyalleri biriktikçe, nehir ağzı etrafında bir kaldırım oluşturur. Bu kaldırım, zamanla genişleyerek delta ovasını meydana getirir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Türkiye’nin en yüksek dağı hangisidir?
+Output:
+Anadolu Dağları’nın en yüksek dağı olan Erciyes Dağı (1950 m) Türkiye’nin en yüksek dağıdır.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Karstik arazide görülen şekillere örnek ver.
+Output:
+Kuytu, göçebe, kaplı, karstik, volkanik, ulaşım ve ticaret yolları üzerinde yer alan yerler gibi nedenler nüfusu etkileyen etmenlerdendir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Pozitivizm neyi savunur?
+Output:
+Pozitivizm, bilginin deney ve gözleme dayanması gerektiğini savunur. Bu görüşe göre, bilginin kaynağı deneyimlerdir ve aklın bu deneyimleri yorumlamasıyla elde edilir. Pozitivizm, bilimin nesnel ve gözlenebilir olmasını gerektirir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : A priori bilgi nedir?
+Output:
+Cevap: A priori bilgi, doğallaştırma ile elde edilen, deneyime dayanmayan, aklın kendi gücüyle elde ettiği mutlak bilgi türüdür. Açıklama: A priori bilgi, İmmanuel Kant’a göre doğallaştırma yöntemiyle elde edilen, deneyime dayanmayan mutlak bilgiyi ifade eder.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Nihilizm neyi ifade eder?
+Output:
+Nihilizm, varlığın ve bilimin anlamsız olduğu, her şeyin değerinin mutlak değerinin olmadığı ve ahlaki değerlerin geçerli olmadığı görüşünü savunur.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : RAM ile ROM arasındaki fark nedir?
+Output:
+RAM kısa süreli bellek, ROM ise uzun süreli bellektir. RAM'de saklanan veriler sürekli çalışırken kalır ve düzenli olarak yenilenir. ROM'de saklanan veriler kalıcıdır ve genellikle programların başlangıç adresleri gibi verilere sahiptir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Python’da listelerin indekslemesi kaçtan başlar?
+Output:
+Listelerin indekslemesi sıfırdan başlar.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Bir ‘döngü’ ne işe yarar?
+Output:
+Döngüler, belirli olayların sürekli olarak tekrarlanmasını sağlar. Örneğin, mevsim döngüsü sayesinde her yıl aynı mevsim özelliklerine sahip bir zaman dilimi yaşanır.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Veri tabanında ‘primary key’ nedir?
+Output:
+‘Primary key’, bir veri tabanındaki bir tablonun her bir kaydı için benzersiz bir değer taşıyan, o tablonun diğer tablolara ait verileri bağlayan anahtar değerdir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Birleşmiş Milletler’in temel amacı nedir?
+Output:
+Cevap: Dünya barışını korumak ve uluslararası iş birliğini sağlamak. Açıklama: Soru, Lise Fizik dersindeki bir başlık olan ‘Birleşmiş Milletler’ ile ilişkilidir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Temel hak ve özgürlükler neden sınırlanabilir?
+Output:
+Temel hak ve özgürlükler sınırlanabilir çünkü bu haklar, toplumun genel refahı, diğer bireylerin hak ve özgürlükleri ve ülkenin güvenliği gibi ortak değerlerle çelişir. Örneğin, ifade özgürlüğü, ülkenin millî güvenliğine karsı tehlike oluşturacak sözler söylenmesi için sınırlanabilir.
+
+
+---
+Instruction: Lise seviyesinde olan bir öğrencinin yönelteceği soruya net bir cevap ve tutarlı bir açıklama ver.
+Input      : Küresel ısınmanın başlıca nedeni nedir?
+Output:
+Küresel ısınmanın başlıca nedeni, atmosferde artan sera gazı miktarıdır. Bu artış, Güneş'ten gelen ısıyı yeryüzünden uzaklaştırıp uzaya geri göndermeyi engelleyerek yeryüzünün sıcaklığının artmasına neden olur.
+
+[OK] Wrote 100 generations to /arf/scratch/teknogrp6/llama31/inference/preds_out.jsonl (JSONL)

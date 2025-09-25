@@ -1,0 +1,487 @@
+/arf/home/teknogrp6u3/miniforge3/envs/tf-training/bin/python
+Python 3.10.18
+PyTorch 2.8.0+cu128 CUDA 12.8
+[DATA] Loaded 62886 samples from HF 'save_to_disk' at /arf/scratch/teknogrp6/llama31/data/tokenized.
+[INFO] Loading meta-llama/Llama-3.1-8B on cuda (dtype=torch.bfloat16)
+[PEFT] Enabled LoRA on modules: ['q_proj', 'k_proj', 'v_proj', 'o_proj', 'gate_proj', 'down_proj', 'up_proj'] (r=32, alpha=64)
+[AUTO] OOM at micro-batch=32, trying smaller…
+[AUTO] OOM at micro-batch=24, trying smaller…
+[AUTO] OOM at micro-batch=20, trying smaller…
+[AUTO] Fit micro-batch=16 (worst-case length 2048)
+[INFO] micro_batch_size=16, grad_accum=4, effective_bs=64
+[INFO] Starting training loop…
+[DEBUG] First batch fetched after 0.0s
+[STEP     25] train_loss_ema=2.4418 | lr=2.232143e-07 | tok/s=2944 | samp/s=21.09 | epoch=0.027
+[STEP     50] train_loss_ema=2.3956 | lr=4.464286e-07 | tok/s=2958 | samp/s=21.46 | epoch=0.054
+[STEP     75] train_loss_ema=2.3584 | lr=6.696429e-07 | tok/s=3066 | samp/s=22.25 | epoch=0.080
+[STEP    100] train_loss_ema=2.3624 | lr=8.928571e-07 | tok/s=3048 | samp/s=22.07 | epoch=0.107
+[STEP    125] train_loss_ema=2.3369 | lr=1.116071e-06 | tok/s=3062 | samp/s=22.07 | epoch=0.134
+[STEP    150] train_loss_ema=2.2630 | lr=1.339286e-06 | tok/s=3017 | samp/s=22.24 | epoch=0.161
+[STEP    175] train_loss_ema=2.1961 | lr=1.562500e-06 | tok/s=3145 | samp/s=22.40 | epoch=0.187
+[STEP    200] train_loss_ema=2.0945 | lr=1.785714e-06 | tok/s=2987 | samp/s=22.25 | epoch=0.214
+[STEP    225] train_loss_ema=1.9663 | lr=2.008929e-06 | tok/s=3122 | samp/s=22.30 | epoch=0.241
+[STEP    250] train_loss_ema=1.8135 | lr=2.232143e-06 | tok/s=3029 | samp/s=22.20 | epoch=0.268
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-250
+[STEP    275] train_loss_ema=1.6456 | lr=2.455357e-06 | tok/s=2985 | samp/s=21.83 | epoch=0.295
+[STEP    300] train_loss_ema=1.4836 | lr=2.678571e-06 | tok/s=3107 | samp/s=21.82 | epoch=0.321
+[STEP    325] train_loss_ema=1.3403 | lr=2.901786e-06 | tok/s=3070 | samp/s=22.15 | epoch=0.348
+[STEP    350] train_loss_ema=1.2031 | lr=3.125000e-06 | tok/s=3138 | samp/s=22.30 | epoch=0.375
+[STEP    375] train_loss_ema=1.0915 | lr=3.348214e-06 | tok/s=3070 | samp/s=22.01 | epoch=0.402
+[STEP    400] train_loss_ema=0.9765 | lr=3.571429e-06 | tok/s=3061 | samp/s=22.69 | epoch=0.429
+[STEP    425] train_loss_ema=0.8885 | lr=3.794643e-06 | tok/s=2869 | samp/s=20.72 | epoch=0.455
+[STEP    450] train_loss_ema=0.7881 | lr=4.017857e-06 | tok/s=3031 | samp/s=21.47 | epoch=0.482
+[STEP    475] train_loss_ema=0.7325 | lr=4.241071e-06 | tok/s=2965 | samp/s=21.50 | epoch=0.509
+[STEP    500] train_loss_ema=0.6874 | lr=4.464286e-06 | tok/s=2953 | samp/s=21.29 | epoch=0.536
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-500
+[EVAL step 500] eval_loss=0.6241 (best=inf) IMPROVED
+[OK] Saved BEST to /arf/scratch/teknogrp6/llama31/checkpoints/best
+[STEP    525] train_loss_ema=0.6393 | lr=4.687500e-06 | tok/s=1854 | samp/s=13.47 | epoch=0.562
+[STEP    550] train_loss_ema=0.6190 | lr=4.910714e-06 | tok/s=3064 | samp/s=22.10 | epoch=0.589
+[STEP    575] train_loss_ema=0.5940 | lr=5.133929e-06 | tok/s=3021 | samp/s=22.96 | epoch=0.616
+[STEP    600] train_loss_ema=0.5906 | lr=5.357143e-06 | tok/s=2860 | samp/s=20.60 | epoch=0.643
+[STEP    625] train_loss_ema=0.5701 | lr=5.580357e-06 | tok/s=3012 | samp/s=22.12 | epoch=0.670
+[STEP    650] train_loss_ema=0.5530 | lr=5.803571e-06 | tok/s=3062 | samp/s=22.04 | epoch=0.696
+[STEP    675] train_loss_ema=0.5331 | lr=6.026786e-06 | tok/s=3076 | samp/s=22.20 | epoch=0.723
+[STEP    700] train_loss_ema=0.5408 | lr=6.250000e-06 | tok/s=3081 | samp/s=22.31 | epoch=0.750
+[STEP    725] train_loss_ema=0.5128 | lr=6.473214e-06 | tok/s=3164 | samp/s=22.52 | epoch=0.777
+[STEP    750] train_loss_ema=0.5100 | lr=6.696429e-06 | tok/s=3080 | samp/s=22.69 | epoch=0.803
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-750
+[STEP    775] train_loss_ema=0.4668 | lr=6.919643e-06 | tok/s=2981 | samp/s=21.62 | epoch=0.830
+[STEP    800] train_loss_ema=0.4676 | lr=7.142857e-06 | tok/s=3070 | samp/s=22.40 | epoch=0.857
+[STEP    825] train_loss_ema=0.4365 | lr=7.366071e-06 | tok/s=3109 | samp/s=22.59 | epoch=0.884
+[STEP    850] train_loss_ema=0.4158 | lr=7.589286e-06 | tok/s=3154 | samp/s=22.56 | epoch=0.911
+[STEP    875] train_loss_ema=0.4123 | lr=7.812500e-06 | tok/s=2993 | samp/s=21.76 | epoch=0.937
+[STEP    900] train_loss_ema=0.4289 | lr=8.035714e-06 | tok/s=3025 | samp/s=22.47 | epoch=0.964
+[STEP    925] train_loss_ema=0.4204 | lr=8.258929e-06 | tok/s=3005 | samp/s=21.37 | epoch=0.991
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-933
+[DEBUG] First batch fetched after 2762.2s
+[STEP    950] train_loss_ema=0.4004 | lr=8.482143e-06 | tok/s=2989 | samp/s=21.70 | epoch=1.018
+[STEP    975] train_loss_ema=0.3829 | lr=8.705357e-06 | tok/s=3061 | samp/s=22.22 | epoch=1.045
+[STEP   1000] train_loss_ema=0.3320 | lr=8.928571e-06 | tok/s=3088 | samp/s=22.42 | epoch=1.072
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-1000
+[EVAL step 1000] eval_loss=0.3491 (best=0.6241) IMPROVED
+[OK] Saved BEST to /arf/scratch/teknogrp6/llama31/checkpoints/best
+[STEP   1025] train_loss_ema=0.3381 | lr=9.151786e-06 | tok/s=1892 | samp/s=13.49 | epoch=1.099
+[STEP   1050] train_loss_ema=0.3297 | lr=9.375000e-06 | tok/s=3058 | samp/s=21.36 | epoch=1.125
+[STEP   1075] train_loss_ema=0.3229 | lr=9.598214e-06 | tok/s=3062 | samp/s=22.24 | epoch=1.152
+[STEP   1100] train_loss_ema=0.3145 | lr=9.821429e-06 | tok/s=3072 | samp/s=22.31 | epoch=1.179
+[STEP   1125] train_loss_ema=0.3329 | lr=9.999987e-06 | tok/s=2895 | samp/s=21.02 | epoch=1.206
+[STEP   1150] train_loss_ema=0.3386 | lr=9.999529e-06 | tok/s=2916 | samp/s=21.48 | epoch=1.232
+[STEP   1175] train_loss_ema=0.3123 | lr=9.998416e-06 | tok/s=3052 | samp/s=21.94 | epoch=1.259
+[STEP   1200] train_loss_ema=0.3005 | lr=9.996650e-06 | tok/s=3131 | samp/s=22.96 | epoch=1.286
+[STEP   1225] train_loss_ema=0.3017 | lr=9.994229e-06 | tok/s=2915 | samp/s=20.90 | epoch=1.313
+[STEP   1250] train_loss_ema=0.3353 | lr=9.991155e-06 | tok/s=3102 | samp/s=22.29 | epoch=1.340
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-1250
+[STEP   1275] train_loss_ema=0.3290 | lr=9.987427e-06 | tok/s=2870 | samp/s=21.30 | epoch=1.366
+[STEP   1300] train_loss_ema=0.3008 | lr=9.983047e-06 | tok/s=3123 | samp/s=22.99 | epoch=1.393
+[STEP   1325] train_loss_ema=0.2883 | lr=9.978014e-06 | tok/s=2885 | samp/s=20.97 | epoch=1.420
+[STEP   1350] train_loss_ema=0.3025 | lr=9.972330e-06 | tok/s=3127 | samp/s=22.50 | epoch=1.447
+[STEP   1375] train_loss_ema=0.2942 | lr=9.965995e-06 | tok/s=3108 | samp/s=22.06 | epoch=1.474
+[STEP   1400] train_loss_ema=0.3052 | lr=9.959010e-06 | tok/s=3044 | samp/s=21.87 | epoch=1.500
+[STEP   1425] train_loss_ema=0.3095 | lr=9.951376e-06 | tok/s=3035 | samp/s=22.19 | epoch=1.527
+[STEP   1450] train_loss_ema=0.2912 | lr=9.943094e-06 | tok/s=3089 | samp/s=22.34 | epoch=1.554
+[STEP   1475] train_loss_ema=0.3153 | lr=9.934165e-06 | tok/s=3002 | samp/s=21.89 | epoch=1.581
+[STEP   1500] train_loss_ema=0.3178 | lr=9.924590e-06 | tok/s=3045 | samp/s=21.60 | epoch=1.607
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-1500
+[EVAL step 1500] eval_loss=0.3178 (best=0.3491) IMPROVED
+[OK] Saved BEST to /arf/scratch/teknogrp6/llama31/checkpoints/best
+[STEP   1525] train_loss_ema=0.3323 | lr=9.914370e-06 | tok/s=1813 | samp/s=13.61 | epoch=1.634
+[STEP   1550] train_loss_ema=0.3225 | lr=9.903507e-06 | tok/s=2898 | samp/s=21.26 | epoch=1.661
+[STEP   1575] train_loss_ema=0.3202 | lr=9.892003e-06 | tok/s=3057 | samp/s=22.34 | epoch=1.688
+[STEP   1600] train_loss_ema=0.3159 | lr=9.879858e-06 | tok/s=3043 | samp/s=21.99 | epoch=1.715
+[STEP   1625] train_loss_ema=0.2971 | lr=9.867075e-06 | tok/s=3004 | samp/s=22.21 | epoch=1.741
+[STEP   1650] train_loss_ema=0.2763 | lr=9.853654e-06 | tok/s=3107 | samp/s=22.68 | epoch=1.768
+[STEP   1675] train_loss_ema=0.3076 | lr=9.839598e-06 | tok/s=3009 | samp/s=21.81 | epoch=1.795
+[STEP   1700] train_loss_ema=0.3334 | lr=9.824909e-06 | tok/s=3073 | samp/s=21.92 | epoch=1.822
+[STEP   1725] train_loss_ema=0.2940 | lr=9.809588e-06 | tok/s=3067 | samp/s=22.58 | epoch=1.848
+[STEP   1750] train_loss_ema=0.2962 | lr=9.793638e-06 | tok/s=3154 | samp/s=22.69 | epoch=1.875
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-1750
+[STEP   1775] train_loss_ema=0.2862 | lr=9.777060e-06 | tok/s=2978 | samp/s=21.58 | epoch=1.902
+[STEP   1800] train_loss_ema=0.2814 | lr=9.759857e-06 | tok/s=3061 | samp/s=22.12 | epoch=1.929
+[STEP   1825] train_loss_ema=0.2908 | lr=9.742032e-06 | tok/s=3008 | samp/s=21.90 | epoch=1.956
+[STEP   1850] train_loss_ema=0.2931 | lr=9.723585e-06 | tok/s=3104 | samp/s=22.18 | epoch=1.982
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-1866
+[DEBUG] First batch fetched after 5572.5s
+[STEP   1875] train_loss_ema=0.3232 | lr=9.704520e-06 | tok/s=2939 | samp/s=21.38 | epoch=2.010
+[STEP   1900] train_loss_ema=0.3044 | lr=9.684839e-06 | tok/s=2941 | samp/s=22.10 | epoch=2.036
+[STEP   1925] train_loss_ema=0.2864 | lr=9.664546e-06 | tok/s=3110 | samp/s=22.22 | epoch=2.063
+[STEP   1950] train_loss_ema=0.2645 | lr=9.643641e-06 | tok/s=3076 | samp/s=22.32 | epoch=2.090
+[STEP   1975] train_loss_ema=0.2721 | lr=9.622129e-06 | tok/s=3038 | samp/s=21.84 | epoch=2.117
+[STEP   2000] train_loss_ema=0.2644 | lr=9.600012e-06 | tok/s=3041 | samp/s=22.59 | epoch=2.144
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-2000
+[EVAL step 2000] eval_loss=0.2981 (best=0.3178) IMPROVED
+[OK] Saved BEST to /arf/scratch/teknogrp6/llama31/checkpoints/best
+[STEP   2025] train_loss_ema=0.2534 | lr=9.577293e-06 | tok/s=1886 | samp/s=13.68 | epoch=2.170
+[STEP   2050] train_loss_ema=0.2654 | lr=9.553975e-06 | tok/s=3065 | samp/s=21.86 | epoch=2.197
+[STEP   2075] train_loss_ema=0.2477 | lr=9.530060e-06 | tok/s=3153 | samp/s=22.82 | epoch=2.224
+[STEP   2100] train_loss_ema=0.2690 | lr=9.505553e-06 | tok/s=2907 | samp/s=21.66 | epoch=2.251
+[STEP   2125] train_loss_ema=0.2732 | lr=9.480456e-06 | tok/s=3156 | samp/s=22.61 | epoch=2.277
+[STEP   2150] train_loss_ema=0.2563 | lr=9.454773e-06 | tok/s=3015 | samp/s=21.69 | epoch=2.304
+[STEP   2175] train_loss_ema=0.2734 | lr=9.428506e-06 | tok/s=3034 | samp/s=22.40 | epoch=2.331
+[STEP   2200] train_loss_ema=0.3053 | lr=9.401660e-06 | tok/s=3083 | samp/s=21.94 | epoch=2.358
+[STEP   2225] train_loss_ema=0.2925 | lr=9.374238e-06 | tok/s=2926 | samp/s=21.06 | epoch=2.385
+[STEP   2250] train_loss_ema=0.2799 | lr=9.346243e-06 | tok/s=3027 | samp/s=22.15 | epoch=2.411
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-2250
+[STEP   2275] train_loss_ema=0.2678 | lr=9.317680e-06 | tok/s=2782 | samp/s=20.40 | epoch=2.438
+[STEP   2300] train_loss_ema=0.2851 | lr=9.288551e-06 | tok/s=2962 | samp/s=21.88 | epoch=2.465
+[STEP   2325] train_loss_ema=0.2713 | lr=9.258861e-06 | tok/s=3038 | samp/s=21.65 | epoch=2.492
+[STEP   2350] train_loss_ema=0.2602 | lr=9.228614e-06 | tok/s=3036 | samp/s=21.44 | epoch=2.518
+[STEP   2375] train_loss_ema=0.2375 | lr=9.197813e-06 | tok/s=3105 | samp/s=21.93 | epoch=2.545
+[STEP   2400] train_loss_ema=0.2310 | lr=9.166462e-06 | tok/s=2954 | samp/s=21.48 | epoch=2.572
+[STEP   2425] train_loss_ema=0.2386 | lr=9.134567e-06 | tok/s=3061 | samp/s=22.05 | epoch=2.599
+[STEP   2450] train_loss_ema=0.2310 | lr=9.102130e-06 | tok/s=3020 | samp/s=21.92 | epoch=2.626
+[STEP   2475] train_loss_ema=0.2182 | lr=9.069156e-06 | tok/s=3089 | samp/s=22.45 | epoch=2.652
+[STEP   2500] train_loss_ema=0.2149 | lr=9.035650e-06 | tok/s=2984 | samp/s=21.47 | epoch=2.679
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-2500
+[EVAL step 2500] eval_loss=0.2825 (best=0.2981) IMPROVED
+[OK] Saved BEST to /arf/scratch/teknogrp6/llama31/checkpoints/best
+[STEP   2525] train_loss_ema=0.2262 | lr=9.001615e-06 | tok/s=1861 | samp/s=13.41 | epoch=2.706
+[STEP   2550] train_loss_ema=0.2244 | lr=8.967057e-06 | tok/s=3090 | samp/s=22.16 | epoch=2.733
+[STEP   2575] train_loss_ema=0.2191 | lr=8.931979e-06 | tok/s=3067 | samp/s=22.33 | epoch=2.760
+[STEP   2600] train_loss_ema=0.2168 | lr=8.896387e-06 | tok/s=3048 | samp/s=21.87 | epoch=2.786
+[STEP   2625] train_loss_ema=0.2478 | lr=8.860285e-06 | tok/s=3048 | samp/s=22.62 | epoch=2.813
+[STEP   2650] train_loss_ema=0.2495 | lr=8.823678e-06 | tok/s=3139 | samp/s=22.84 | epoch=2.840
+[STEP   2675] train_loss_ema=0.2416 | lr=8.786570e-06 | tok/s=3105 | samp/s=22.12 | epoch=2.867
+[STEP   2700] train_loss_ema=0.2328 | lr=8.748966e-06 | tok/s=3035 | samp/s=21.34 | epoch=2.893
+[STEP   2725] train_loss_ema=0.2447 | lr=8.710872e-06 | tok/s=3019 | samp/s=22.10 | epoch=2.920
+[STEP   2750] train_loss_ema=0.2356 | lr=8.672292e-06 | tok/s=2965 | samp/s=22.01 | epoch=2.947
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-2750
+[STEP   2775] train_loss_ema=0.2356 | lr=8.633231e-06 | tok/s=3059 | samp/s=21.99 | epoch=2.974
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-2799
+[DEBUG] First batch fetched after 8382.8s
+[STEP   2800] train_loss_ema=0.2443 | lr=8.593695e-06 | tok/s=2964 | samp/s=22.07 | epoch=3.001
+[STEP   2825] train_loss_ema=0.2419 | lr=8.553689e-06 | tok/s=3122 | samp/s=21.93 | epoch=3.028
+[STEP   2850] train_loss_ema=0.2343 | lr=8.513217e-06 | tok/s=3039 | samp/s=21.26 | epoch=3.055
+[STEP   2875] train_loss_ema=0.2230 | lr=8.472286e-06 | tok/s=3057 | samp/s=22.77 | epoch=3.081
+[STEP   2900] train_loss_ema=0.2087 | lr=8.430900e-06 | tok/s=3021 | samp/s=22.21 | epoch=3.108
+[STEP   2925] train_loss_ema=0.2040 | lr=8.389065e-06 | tok/s=3086 | samp/s=23.10 | epoch=3.135
+[STEP   2950] train_loss_ema=0.1998 | lr=8.346786e-06 | tok/s=3077 | samp/s=22.47 | epoch=3.162
+[STEP   2975] train_loss_ema=0.2160 | lr=8.304070e-06 | tok/s=3032 | samp/s=22.39 | epoch=3.189
+[STEP   3000] train_loss_ema=0.2256 | lr=8.260921e-06 | tok/s=3045 | samp/s=22.39 | epoch=3.215
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-3000
+[EVAL step 3000] eval_loss=0.2720 (best=0.2825) IMPROVED
+[OK] Saved BEST to /arf/scratch/teknogrp6/llama31/checkpoints/best
+[STEP   3025] train_loss_ema=0.2419 | lr=8.217345e-06 | tok/s=1881 | samp/s=13.52 | epoch=3.242
+[STEP   3050] train_loss_ema=0.2347 | lr=8.173348e-06 | tok/s=3062 | samp/s=22.37 | epoch=3.269
+[STEP   3075] train_loss_ema=0.2135 | lr=8.128936e-06 | tok/s=3076 | samp/s=22.53 | epoch=3.296
+[STEP   3100] train_loss_ema=0.2054 | lr=8.084114e-06 | tok/s=2966 | samp/s=21.19 | epoch=3.322
+[STEP   3125] train_loss_ema=0.1981 | lr=8.038888e-06 | tok/s=3104 | samp/s=22.57 | epoch=3.349
+[STEP   3150] train_loss_ema=0.2227 | lr=7.993265e-06 | tok/s=2984 | samp/s=21.67 | epoch=3.376
+[STEP   3175] train_loss_ema=0.2328 | lr=7.947250e-06 | tok/s=3097 | samp/s=22.77 | epoch=3.403
+[STEP   3200] train_loss_ema=0.2495 | lr=7.900849e-06 | tok/s=2916 | samp/s=21.33 | epoch=3.430
+[STEP   3225] train_loss_ema=0.2195 | lr=7.854069e-06 | tok/s=2959 | samp/s=20.90 | epoch=3.456
+[STEP   3250] train_loss_ema=0.2241 | lr=7.806915e-06 | tok/s=2945 | samp/s=20.91 | epoch=3.483
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-3250
+[STEP   3275] train_loss_ema=0.2155 | lr=7.759393e-06 | tok/s=2960 | samp/s=21.48 | epoch=3.510
+[STEP   3300] train_loss_ema=0.2023 | lr=7.711511e-06 | tok/s=3004 | samp/s=22.21 | epoch=3.537
+[STEP   3325] train_loss_ema=0.1941 | lr=7.663273e-06 | tok/s=3162 | samp/s=22.95 | epoch=3.563
+[STEP   3350] train_loss_ema=0.1932 | lr=7.614687e-06 | tok/s=3019 | samp/s=21.58 | epoch=3.590
+[STEP   3375] train_loss_ema=0.2043 | lr=7.565759e-06 | tok/s=3034 | samp/s=22.39 | epoch=3.617
+[STEP   3400] train_loss_ema=0.2158 | lr=7.516495e-06 | tok/s=2968 | samp/s=21.85 | epoch=3.644
+[STEP   3425] train_loss_ema=0.2147 | lr=7.466901e-06 | tok/s=3042 | samp/s=21.33 | epoch=3.671
+[STEP   3450] train_loss_ema=0.2032 | lr=7.416985e-06 | tok/s=3035 | samp/s=22.36 | epoch=3.697
+[STEP   3475] train_loss_ema=0.2114 | lr=7.366752e-06 | tok/s=3057 | samp/s=22.48 | epoch=3.724
+[STEP   3500] train_loss_ema=0.2145 | lr=7.316210e-06 | tok/s=3080 | samp/s=21.96 | epoch=3.751
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-3500
+[EVAL step 3500] eval_loss=0.2600 (best=0.2720) IMPROVED
+[OK] Saved BEST to /arf/scratch/teknogrp6/llama31/checkpoints/best
+[STEP   3525] train_loss_ema=0.2120 | lr=7.265364e-06 | tok/s=1893 | samp/s=13.37 | epoch=3.778
+[STEP   3550] train_loss_ema=0.2027 | lr=7.214222e-06 | tok/s=3050 | samp/s=21.53 | epoch=3.805
+[STEP   3575] train_loss_ema=0.2027 | lr=7.162790e-06 | tok/s=2956 | samp/s=22.01 | epoch=3.831
+[STEP   3600] train_loss_ema=0.1969 | lr=7.111075e-06 | tok/s=2984 | samp/s=22.17 | epoch=3.858
+[STEP   3625] train_loss_ema=0.2083 | lr=7.059084e-06 | tok/s=3039 | samp/s=21.84 | epoch=3.885
+[STEP   3650] train_loss_ema=0.2101 | lr=7.006823e-06 | tok/s=3108 | samp/s=22.47 | epoch=3.912
+[STEP   3675] train_loss_ema=0.1862 | lr=6.954299e-06 | tok/s=3068 | samp/s=22.04 | epoch=3.938
+[STEP   3700] train_loss_ema=0.1874 | lr=6.901520e-06 | tok/s=2922 | samp/s=20.78 | epoch=3.965
+[STEP   3725] train_loss_ema=0.2062 | lr=6.848492e-06 | tok/s=3118 | samp/s=22.37 | epoch=3.992
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-3732
+[DEBUG] First batch fetched after 11192.0s
+[STEP   3750] train_loss_ema=0.2097 | lr=6.795222e-06 | tok/s=2979 | samp/s=21.92 | epoch=4.019
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-3750
+[STEP   3775] train_loss_ema=0.1940 | lr=6.741716e-06 | tok/s=3021 | samp/s=21.16 | epoch=4.046
+[STEP   3800] train_loss_ema=0.2015 | lr=6.687983e-06 | tok/s=2985 | samp/s=21.69 | epoch=4.073
+[STEP   3825] train_loss_ema=0.1821 | lr=6.634029e-06 | tok/s=3064 | samp/s=22.12 | epoch=4.100
+[STEP   3850] train_loss_ema=0.1544 | lr=6.579861e-06 | tok/s=3097 | samp/s=22.38 | epoch=4.126
+[STEP   3875] train_loss_ema=0.1502 | lr=6.525487e-06 | tok/s=3034 | samp/s=22.46 | epoch=4.153
+[STEP   3900] train_loss_ema=0.1728 | lr=6.470912e-06 | tok/s=2883 | samp/s=20.18 | epoch=4.180
+[STEP   3925] train_loss_ema=0.1674 | lr=6.416146e-06 | tok/s=3000 | samp/s=21.49 | epoch=4.207
+[STEP   3950] train_loss_ema=0.1905 | lr=6.361193e-06 | tok/s=2940 | samp/s=22.06 | epoch=4.234
+[STEP   3975] train_loss_ema=0.1845 | lr=6.306063e-06 | tok/s=3080 | samp/s=22.25 | epoch=4.260
+[STEP   4000] train_loss_ema=0.2001 | lr=6.250762e-06 | tok/s=3015 | samp/s=21.76 | epoch=4.287
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-4000
+[EVAL step 4000] eval_loss=0.2542 (best=0.2600) IMPROVED
+[OK] Saved BEST to /arf/scratch/teknogrp6/llama31/checkpoints/best
+[STEP   4025] train_loss_ema=0.1874 | lr=6.195297e-06 | tok/s=1840 | samp/s=13.36 | epoch=4.314
+[STEP   4050] train_loss_ema=0.1801 | lr=6.139675e-06 | tok/s=3102 | samp/s=22.33 | epoch=4.341
+[STEP   4075] train_loss_ema=0.1851 | lr=6.083904e-06 | tok/s=3040 | samp/s=22.00 | epoch=4.367
+[STEP   4100] train_loss_ema=0.1947 | lr=6.027992e-06 | tok/s=3015 | samp/s=22.17 | epoch=4.394
+[STEP   4125] train_loss_ema=0.1830 | lr=5.971945e-06 | tok/s=2993 | samp/s=22.28 | epoch=4.421
+[STEP   4150] train_loss_ema=0.1726 | lr=5.915771e-06 | tok/s=2849 | samp/s=21.04 | epoch=4.448
+[STEP   4175] train_loss_ema=0.1757 | lr=5.859476e-06 | tok/s=3037 | samp/s=22.33 | epoch=4.475
+[STEP   4200] train_loss_ema=0.1778 | lr=5.803070e-06 | tok/s=3093 | samp/s=22.37 | epoch=4.501
+[STEP   4225] train_loss_ema=0.1867 | lr=5.746558e-06 | tok/s=3164 | samp/s=22.53 | epoch=4.528
+[STEP   4250] train_loss_ema=0.1857 | lr=5.689949e-06 | tok/s=2908 | samp/s=20.93 | epoch=4.555
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-4250
+[PRUNE] Deleted old checkpoint /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-250
+[STEP   4275] train_loss_ema=0.1781 | lr=5.633249e-06 | tok/s=2988 | samp/s=21.51 | epoch=4.582
+[STEP   4300] train_loss_ema=0.1600 | lr=5.576466e-06 | tok/s=3093 | samp/s=22.25 | epoch=4.608
+[STEP   4325] train_loss_ema=0.1979 | lr=5.519608e-06 | tok/s=2994 | samp/s=21.98 | epoch=4.635
+[STEP   4350] train_loss_ema=0.1922 | lr=5.462682e-06 | tok/s=3087 | samp/s=22.08 | epoch=4.662
+[STEP   4375] train_loss_ema=0.1963 | lr=5.405695e-06 | tok/s=3011 | samp/s=21.71 | epoch=4.689
+[STEP   4400] train_loss_ema=0.1896 | lr=5.348656e-06 | tok/s=3108 | samp/s=22.53 | epoch=4.716
+[STEP   4425] train_loss_ema=0.1758 | lr=5.291570e-06 | tok/s=3146 | samp/s=22.80 | epoch=4.742
+[STEP   4450] train_loss_ema=0.1912 | lr=5.234447e-06 | tok/s=3069 | samp/s=22.26 | epoch=4.769
+[STEP   4475] train_loss_ema=0.1693 | lr=5.177292e-06 | tok/s=3039 | samp/s=22.48 | epoch=4.796
+[STEP   4500] train_loss_ema=0.1969 | lr=5.120115e-06 | tok/s=2951 | samp/s=21.86 | epoch=4.823
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-4500
+[PRUNE] Deleted old checkpoint /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-500
+[EVAL step 4500] eval_loss=0.2438 (best=0.2542) IMPROVED
+[OK] Saved BEST to /arf/scratch/teknogrp6/llama31/checkpoints/best
+[STEP   4525] train_loss_ema=0.2022 | lr=5.062922e-06 | tok/s=1856 | samp/s=13.19 | epoch=4.850
+[STEP   4550] train_loss_ema=0.2044 | lr=5.005720e-06 | tok/s=2996 | samp/s=22.14 | epoch=4.876
+[STEP   4575] train_loss_ema=0.1906 | lr=4.948518e-06 | tok/s=3068 | samp/s=22.34 | epoch=4.903
+[STEP   4600] train_loss_ema=0.1888 | lr=4.891323e-06 | tok/s=3173 | samp/s=22.61 | epoch=4.930
+[STEP   4625] train_loss_ema=0.1867 | lr=4.834142e-06 | tok/s=3124 | samp/s=22.41 | epoch=4.957
+[STEP   4650] train_loss_ema=0.1720 | lr=4.776982e-06 | tok/s=3116 | samp/s=22.49 | epoch=4.983
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-4665
+[PRUNE] Deleted old checkpoint /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-750
+[DEBUG] First batch fetched after 14001.7s
+[STEP   4675] train_loss_ema=0.1564 | lr=4.719852e-06 | tok/s=3065 | samp/s=21.87 | epoch=5.011
+[STEP   4700] train_loss_ema=0.1548 | lr=4.662758e-06 | tok/s=3021 | samp/s=22.68 | epoch=5.037
+[STEP   4725] train_loss_ema=0.1487 | lr=4.605709e-06 | tok/s=3075 | samp/s=22.63 | epoch=5.064
+[STEP   4750] train_loss_ema=0.1475 | lr=4.548711e-06 | tok/s=3024 | samp/s=22.06 | epoch=5.091
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-4750
+[PRUNE] Deleted old checkpoint /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-933
+[STEP   4775] train_loss_ema=0.1469 | lr=4.491772e-06 | tok/s=2907 | samp/s=21.34 | epoch=5.118
+[STEP   4800] train_loss_ema=0.1517 | lr=4.434900e-06 | tok/s=3143 | samp/s=22.70 | epoch=5.145
+[STEP   4825] train_loss_ema=0.1570 | lr=4.378101e-06 | tok/s=3124 | samp/s=22.03 | epoch=5.171
+[STEP   4850] train_loss_ema=0.1512 | lr=4.321384e-06 | tok/s=3093 | samp/s=21.81 | epoch=5.198
+[STEP   4875] train_loss_ema=0.1650 | lr=4.264756e-06 | tok/s=3056 | samp/s=21.93 | epoch=5.225
+[STEP   4900] train_loss_ema=0.1667 | lr=4.208224e-06 | tok/s=2971 | samp/s=21.81 | epoch=5.252
+[STEP   4925] train_loss_ema=0.1730 | lr=4.151796e-06 | tok/s=3099 | samp/s=22.69 | epoch=5.279
+[STEP   4950] train_loss_ema=0.1590 | lr=4.095479e-06 | tok/s=3123 | samp/s=21.80 | epoch=5.305
+[STEP   4975] train_loss_ema=0.1658 | lr=4.039280e-06 | tok/s=3106 | samp/s=23.09 | epoch=5.332
+[STEP   5000] train_loss_ema=0.1556 | lr=3.983207e-06 | tok/s=3099 | samp/s=22.47 | epoch=5.359
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-5000
+[PRUNE] Deleted old checkpoint /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-1000
+[EVAL step 5000] eval_loss=0.2412 (best=0.2438) IMPROVED
+[OK] Saved BEST to /arf/scratch/teknogrp6/llama31/checkpoints/best
+[STEP   5025] train_loss_ema=0.1593 | lr=3.927267e-06 | tok/s=1892 | samp/s=13.54 | epoch=5.386
+[STEP   5050] train_loss_ema=0.1514 | lr=3.871467e-06 | tok/s=3104 | samp/s=22.67 | epoch=5.412
+[STEP   5075] train_loss_ema=0.1424 | lr=3.815815e-06 | tok/s=2966 | samp/s=21.70 | epoch=5.439
+[STEP   5100] train_loss_ema=0.1427 | lr=3.760319e-06 | tok/s=2875 | samp/s=20.95 | epoch=5.466
+[STEP   5125] train_loss_ema=0.1436 | lr=3.704984e-06 | tok/s=3050 | samp/s=21.70 | epoch=5.493
+[STEP   5150] train_loss_ema=0.1465 | lr=3.649819e-06 | tok/s=2964 | samp/s=21.40 | epoch=5.520
+[STEP   5175] train_loss_ema=0.1344 | lr=3.594830e-06 | tok/s=2821 | samp/s=20.16 | epoch=5.546
+[STEP   5200] train_loss_ema=0.1312 | lr=3.540026e-06 | tok/s=3012 | samp/s=22.38 | epoch=5.573
+[STEP   5225] train_loss_ema=0.1405 | lr=3.485412e-06 | tok/s=3039 | samp/s=21.79 | epoch=5.600
+[STEP   5250] train_loss_ema=0.1571 | lr=3.430997e-06 | tok/s=3048 | samp/s=22.25 | epoch=5.627
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-5250
+[PRUNE] Deleted old checkpoint /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-1250
+[STEP   5275] train_loss_ema=0.1573 | lr=3.376787e-06 | tok/s=2969 | samp/s=21.83 | epoch=5.653
+[STEP   5300] train_loss_ema=0.1719 | lr=3.322790e-06 | tok/s=2926 | samp/s=21.31 | epoch=5.680
+[STEP   5325] train_loss_ema=0.1636 | lr=3.269012e-06 | tok/s=3117 | samp/s=22.69 | epoch=5.707
+[STEP   5350] train_loss_ema=0.1543 | lr=3.215461e-06 | tok/s=3061 | samp/s=22.18 | epoch=5.734
+[STEP   5375] train_loss_ema=0.1458 | lr=3.162143e-06 | tok/s=3046 | samp/s=21.90 | epoch=5.761
+[STEP   5400] train_loss_ema=0.1631 | lr=3.109066e-06 | tok/s=3102 | samp/s=22.61 | epoch=5.787
+[STEP   5425] train_loss_ema=0.1587 | lr=3.056236e-06 | tok/s=3090 | samp/s=21.65 | epoch=5.814
+[STEP   5450] train_loss_ema=0.1538 | lr=3.003661e-06 | tok/s=2916 | samp/s=21.47 | epoch=5.841
+[STEP   5475] train_loss_ema=0.1503 | lr=2.951347e-06 | tok/s=3030 | samp/s=22.18 | epoch=5.868
+[STEP   5500] train_loss_ema=0.1575 | lr=2.899301e-06 | tok/s=3140 | samp/s=22.81 | epoch=5.895
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-5500
+[PRUNE] Deleted old checkpoint /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-1500
+[EVAL step 5500] eval_loss=0.2353 (best=0.2412) IMPROVED
+[OK] Saved BEST to /arf/scratch/teknogrp6/llama31/checkpoints/best
+[STEP   5525] train_loss_ema=0.1525 | lr=2.847531e-06 | tok/s=1831 | samp/s=13.31 | epoch=5.921
+[STEP   5550] train_loss_ema=0.1551 | lr=2.796041e-06 | tok/s=2982 | samp/s=21.62 | epoch=5.948
+[STEP   5575] train_loss_ema=0.1511 | lr=2.744841e-06 | tok/s=3067 | samp/s=21.90 | epoch=5.975
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-5598
+[PRUNE] Deleted old checkpoint /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-1750
+[DEBUG] First batch fetched after 16812.8s
+[STEP   5600] train_loss_ema=0.1626 | lr=2.693935e-06 | tok/s=2987 | samp/s=21.47 | epoch=6.002
+[STEP   5625] train_loss_ema=0.1544 | lr=2.643332e-06 | tok/s=2929 | samp/s=21.02 | epoch=6.029
+[STEP   5650] train_loss_ema=0.1356 | lr=2.593036e-06 | tok/s=3170 | samp/s=22.89 | epoch=6.056
+[STEP   5675] train_loss_ema=0.1478 | lr=2.543056e-06 | tok/s=3036 | samp/s=22.72 | epoch=6.082
+[STEP   5700] train_loss_ema=0.1488 | lr=2.493398e-06 | tok/s=3070 | samp/s=22.30 | epoch=6.109
+[STEP   5725] train_loss_ema=0.1464 | lr=2.444067e-06 | tok/s=2950 | samp/s=21.75 | epoch=6.136
+[STEP   5750] train_loss_ema=0.1445 | lr=2.395071e-06 | tok/s=3115 | samp/s=22.12 | epoch=6.163
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-5750
+[PRUNE] Deleted old checkpoint /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-1866
+[STEP   5775] train_loss_ema=0.1389 | lr=2.346416e-06 | tok/s=3027 | samp/s=21.94 | epoch=6.190
+[STEP   5800] train_loss_ema=0.1397 | lr=2.298108e-06 | tok/s=3061 | samp/s=22.03 | epoch=6.216
+[STEP   5825] train_loss_ema=0.1467 | lr=2.250154e-06 | tok/s=3064 | samp/s=22.32 | epoch=6.243
+[STEP   5850] train_loss_ema=0.1418 | lr=2.202560e-06 | tok/s=3078 | samp/s=22.55 | epoch=6.270
+[STEP   5875] train_loss_ema=0.1309 | lr=2.155332e-06 | tok/s=3128 | samp/s=23.13 | epoch=6.297
+[STEP   5900] train_loss_ema=0.1401 | lr=2.108477e-06 | tok/s=3084 | samp/s=22.48 | epoch=6.324
+[STEP   5925] train_loss_ema=0.1517 | lr=2.061999e-06 | tok/s=2940 | samp/s=21.88 | epoch=6.350
+[STEP   5950] train_loss_ema=0.1407 | lr=2.015907e-06 | tok/s=3052 | samp/s=22.64 | epoch=6.377
+[STEP   5975] train_loss_ema=0.1473 | lr=1.970205e-06 | tok/s=2907 | samp/s=21.05 | epoch=6.404
+[STEP   6000] train_loss_ema=0.1524 | lr=1.924899e-06 | tok/s=2997 | samp/s=21.83 | epoch=6.431
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-6000
+[PRUNE] Deleted old checkpoint /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-2000
+[EVAL step 6000] eval_loss=0.2339 (best=0.2353) IMPROVED
+[OK] Saved BEST to /arf/scratch/teknogrp6/llama31/checkpoints/best
+[STEP   6025] train_loss_ema=0.1516 | lr=1.879996e-06 | tok/s=1888 | samp/s=13.66 | epoch=6.457
+[STEP   6050] train_loss_ema=0.1443 | lr=1.835501e-06 | tok/s=3018 | samp/s=21.05 | epoch=6.484
+[STEP   6075] train_loss_ema=0.1418 | lr=1.791421e-06 | tok/s=2997 | samp/s=22.02 | epoch=6.511
+[STEP   6100] train_loss_ema=0.1439 | lr=1.747760e-06 | tok/s=2931 | samp/s=20.65 | epoch=6.538
+[STEP   6125] train_loss_ema=0.1394 | lr=1.704525e-06 | tok/s=3079 | samp/s=21.72 | epoch=6.565
+[STEP   6150] train_loss_ema=0.1477 | lr=1.661722e-06 | tok/s=2956 | samp/s=21.02 | epoch=6.591
+[STEP   6175] train_loss_ema=0.1384 | lr=1.619355e-06 | tok/s=3034 | samp/s=22.48 | epoch=6.618
+[STEP   6200] train_loss_ema=0.1426 | lr=1.577431e-06 | tok/s=3105 | samp/s=22.05 | epoch=6.645
+[STEP   6225] train_loss_ema=0.1357 | lr=1.535955e-06 | tok/s=3085 | samp/s=22.76 | epoch=6.672
+[STEP   6250] train_loss_ema=0.1397 | lr=1.494932e-06 | tok/s=3077 | samp/s=21.98 | epoch=6.698
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-6250
+[PRUNE] Deleted old checkpoint /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-2250
+[STEP   6275] train_loss_ema=0.1517 | lr=1.454368e-06 | tok/s=2987 | samp/s=21.84 | epoch=6.725
+[STEP   6300] train_loss_ema=0.1445 | lr=1.414268e-06 | tok/s=3017 | samp/s=21.51 | epoch=6.752
+[STEP   6325] train_loss_ema=0.1541 | lr=1.374638e-06 | tok/s=3062 | samp/s=22.22 | epoch=6.779
+[STEP   6350] train_loss_ema=0.1354 | lr=1.335482e-06 | tok/s=3178 | samp/s=22.87 | epoch=6.806
+[STEP   6375] train_loss_ema=0.1343 | lr=1.296805e-06 | tok/s=3026 | samp/s=22.18 | epoch=6.832
+[STEP   6400] train_loss_ema=0.1376 | lr=1.258614e-06 | tok/s=3063 | samp/s=22.50 | epoch=6.859
+[STEP   6425] train_loss_ema=0.1317 | lr=1.220912e-06 | tok/s=3078 | samp/s=22.29 | epoch=6.886
+[STEP   6450] train_loss_ema=0.1263 | lr=1.183704e-06 | tok/s=3011 | samp/s=22.11 | epoch=6.913
+[STEP   6475] train_loss_ema=0.1323 | lr=1.146996e-06 | tok/s=3120 | samp/s=21.92 | epoch=6.940
+[STEP   6500] train_loss_ema=0.1471 | lr=1.110793e-06 | tok/s=3017 | samp/s=22.20 | epoch=6.966
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-6500
+[PRUNE] Deleted old checkpoint /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-2500
+[EVAL step 6500] eval_loss=0.2311 (best=0.2339) IMPROVED
+[OK] Saved BEST to /arf/scratch/teknogrp6/llama31/checkpoints/best
+[STEP   6525] train_loss_ema=0.1324 | lr=1.075098e-06 | tok/s=1894 | samp/s=13.63 | epoch=6.993
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-6531
+[PRUNE] Deleted old checkpoint /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-2750
+[DEBUG] First batch fetched after 19615.6s
+[STEP   6550] train_loss_ema=0.1219 | lr=1.039917e-06 | tok/s=2945 | samp/s=21.95 | epoch=7.020
+[STEP   6575] train_loss_ema=0.1207 | lr=1.005255e-06 | tok/s=3092 | samp/s=22.02 | epoch=7.047
+[STEP   6600] train_loss_ema=0.1107 | lr=9.711150e-07 | tok/s=3058 | samp/s=21.93 | epoch=7.074
+[STEP   6625] train_loss_ema=0.1268 | lr=9.375027e-07 | tok/s=3095 | samp/s=21.71 | epoch=7.101
+[STEP   6650] train_loss_ema=0.1340 | lr=9.044221e-07 | tok/s=3068 | samp/s=22.68 | epoch=7.127
+[STEP   6675] train_loss_ema=0.1410 | lr=8.718775e-07 | tok/s=3099 | samp/s=22.68 | epoch=7.154
+[STEP   6700] train_loss_ema=0.1237 | lr=8.398732e-07 | tok/s=3017 | samp/s=22.12 | epoch=7.181
+[STEP   6725] train_loss_ema=0.1213 | lr=8.084135e-07 | tok/s=3038 | samp/s=22.66 | epoch=7.208
+[STEP   6750] train_loss_ema=0.1309 | lr=7.775024e-07 | tok/s=2963 | samp/s=21.30 | epoch=7.235
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-6750
+[PRUNE] Deleted old checkpoint /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-2799
+[STEP   6775] train_loss_ema=0.1230 | lr=7.471439e-07 | tok/s=2992 | samp/s=22.31 | epoch=7.261
+[STEP   6800] train_loss_ema=0.1227 | lr=7.173421e-07 | tok/s=3109 | samp/s=22.01 | epoch=7.288
+[STEP   6825] train_loss_ema=0.1226 | lr=6.881008e-07 | tok/s=3002 | samp/s=22.20 | epoch=7.315
+[STEP   6850] train_loss_ema=0.1236 | lr=6.594239e-07 | tok/s=2985 | samp/s=22.40 | epoch=7.342
+[STEP   6875] train_loss_ema=0.1283 | lr=6.313151e-07 | tok/s=3022 | samp/s=21.83 | epoch=7.369
+[STEP   6900] train_loss_ema=0.1191 | lr=6.037781e-07 | tok/s=3103 | samp/s=22.24 | epoch=7.395
+[STEP   6925] train_loss_ema=0.1257 | lr=5.768165e-07 | tok/s=2880 | samp/s=21.21 | epoch=7.422
+[STEP   6950] train_loss_ema=0.1252 | lr=5.504339e-07 | tok/s=3052 | samp/s=22.18 | epoch=7.449
+[STEP   6975] train_loss_ema=0.1227 | lr=5.246336e-07 | tok/s=2983 | samp/s=21.75 | epoch=7.476
+[STEP   7000] train_loss_ema=0.1193 | lr=4.994191e-07 | tok/s=3164 | samp/s=23.16 | epoch=7.502
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-7000
+[PRUNE] Deleted old checkpoint /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-3000
+[EVAL step 7000] eval_loss=0.2316 (best=0.2311) 
+[STEP   7025] train_loss_ema=0.1216 | lr=4.747937e-07 | tok/s=1894 | samp/s=13.49 | epoch=7.529
+[STEP   7050] train_loss_ema=0.1057 | lr=4.507605e-07 | tok/s=3176 | samp/s=22.44 | epoch=7.556
+[STEP   7075] train_loss_ema=0.1162 | lr=4.273228e-07 | tok/s=3010 | samp/s=22.27 | epoch=7.583
+[STEP   7100] train_loss_ema=0.1308 | lr=4.044836e-07 | tok/s=3105 | samp/s=22.29 | epoch=7.610
+[STEP   7125] train_loss_ema=0.1348 | lr=3.822458e-07 | tok/s=3071 | samp/s=22.19 | epoch=7.636
+[STEP   7150] train_loss_ema=0.1323 | lr=3.606125e-07 | tok/s=3093 | samp/s=22.10 | epoch=7.663
+[STEP   7175] train_loss_ema=0.1433 | lr=3.395864e-07 | tok/s=3037 | samp/s=22.12 | epoch=7.690
+[STEP   7200] train_loss_ema=0.1361 | lr=3.191703e-07 | tok/s=3044 | samp/s=22.56 | epoch=7.717
+[STEP   7225] train_loss_ema=0.1348 | lr=2.993668e-07 | tok/s=2989 | samp/s=21.64 | epoch=7.743
+[STEP   7250] train_loss_ema=0.1283 | lr=2.801786e-07 | tok/s=2828 | samp/s=20.80 | epoch=7.770
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-7250
+[PRUNE] Deleted old checkpoint /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-3250
+[STEP   7275] train_loss_ema=0.1251 | lr=2.616082e-07 | tok/s=3006 | samp/s=21.29 | epoch=7.797
+[STEP   7300] train_loss_ema=0.1185 | lr=2.436579e-07 | tok/s=3002 | samp/s=21.19 | epoch=7.824
+[STEP   7325] train_loss_ema=0.1215 | lr=2.263302e-07 | tok/s=3093 | samp/s=22.06 | epoch=7.851
+[STEP   7350] train_loss_ema=0.1229 | lr=2.096273e-07 | tok/s=3030 | samp/s=21.76 | epoch=7.877
+[STEP   7375] train_loss_ema=0.1164 | lr=1.935514e-07 | tok/s=3061 | samp/s=21.94 | epoch=7.904
+[STEP   7400] train_loss_ema=0.1192 | lr=1.781046e-07 | tok/s=3063 | samp/s=21.81 | epoch=7.931
+[STEP   7425] train_loss_ema=0.1393 | lr=1.632889e-07 | tok/s=2995 | samp/s=21.93 | epoch=7.958
+[STEP   7450] train_loss_ema=0.1290 | lr=1.491062e-07 | tok/s=3069 | samp/s=22.24 | epoch=7.985
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-7464
+[PRUNE] Deleted old checkpoint /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-3500
+[DEBUG] First batch fetched after 22374.5s
+[STEP   7475] train_loss_ema=0.1257 | lr=1.355585e-07 | tok/s=2847 | samp/s=20.67 | epoch=8.012
+[STEP   7500] train_loss_ema=0.1225 | lr=1.226475e-07 | tok/s=2889 | samp/s=21.03 | epoch=8.039
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-7500
+[PRUNE] Deleted old checkpoint /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-3732
+[EVAL step 7500] eval_loss=0.2321 (best=0.2311) 
+[STEP   7525] train_loss_ema=0.1171 | lr=1.103748e-07 | tok/s=1875 | samp/s=13.65 | epoch=8.065
+[STEP   7550] train_loss_ema=0.1103 | lr=9.874214e-08 | tok/s=3149 | samp/s=21.98 | epoch=8.092
+[STEP   7575] train_loss_ema=0.1182 | lr=8.775098e-08 | tok/s=3123 | samp/s=22.23 | epoch=8.119
+[STEP   7600] train_loss_ema=0.1247 | lr=7.740275e-08 | tok/s=3007 | samp/s=21.56 | epoch=8.146
+[STEP   7625] train_loss_ema=0.1276 | lr=6.769883e-08 | tok/s=2868 | samp/s=21.20 | epoch=8.172
+[STEP   7650] train_loss_ema=0.1229 | lr=5.864048e-08 | tok/s=3104 | samp/s=21.86 | epoch=8.199
+[STEP   7675] train_loss_ema=0.1200 | lr=5.022889e-08 | tok/s=3004 | samp/s=22.13 | epoch=8.226
+[STEP   7700] train_loss_ema=0.1274 | lr=4.246515e-08 | tok/s=3036 | samp/s=22.23 | epoch=8.253
+[STEP   7725] train_loss_ema=0.1318 | lr=3.535029e-08 | tok/s=3047 | samp/s=22.10 | epoch=8.280
+[STEP   7750] train_loss_ema=0.1190 | lr=2.888523e-08 | tok/s=3112 | samp/s=22.03 | epoch=8.306
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-7750
+[PRUNE] Deleted old checkpoint /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-3750
+[STEP   7775] train_loss_ema=0.1366 | lr=2.307082e-08 | tok/s=2891 | samp/s=21.53 | epoch=8.333
+[STEP   7800] train_loss_ema=0.1408 | lr=1.790782e-08 | tok/s=3064 | samp/s=21.77 | epoch=8.360
+[STEP   7825] train_loss_ema=0.1264 | lr=1.339691e-08 | tok/s=3113 | samp/s=22.25 | epoch=8.387
+[STEP   7850] train_loss_ema=0.1290 | lr=9.538675e-09 | tok/s=3082 | samp/s=22.52 | epoch=8.414
+[STEP   7875] train_loss_ema=0.1215 | lr=6.333625e-09 | tok/s=3028 | samp/s=22.71 | epoch=8.440
+[STEP   7900] train_loss_ema=0.1361 | lr=3.782176e-09 | tok/s=3095 | samp/s=22.74 | epoch=8.467
+[STEP   7925] train_loss_ema=0.1285 | lr=1.884664e-09 | tok/s=2988 | samp/s=21.58 | epoch=8.494
+[STEP   7950] train_loss_ema=0.1080 | lr=6.413358e-10 | tok/s=3134 | samp/s=22.38 | epoch=8.521
+[STEP   7975] train_loss_ema=0.1084 | lr=5.235497e-11 | tok/s=2960 | samp/s=22.05 | epoch=8.547
+[STEP   8000] train_loss_ema=0.1153 | lr=9.999882e-06 | tok/s=3135 | samp/s=23.01 | epoch=8.574
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-8000
+[PRUNE] Deleted old checkpoint /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-4000
+[EVAL step 8000] eval_loss=0.2416 (best=0.2311) 
+[STEP   8025] train_loss_ema=0.1266 | lr=9.999162e-06 | tok/s=1856 | samp/s=13.56 | epoch=8.601
+[STEP   8050] train_loss_ema=0.1180 | lr=9.997788e-06 | tok/s=3013 | samp/s=21.70 | epoch=8.628
+[STEP   8075] train_loss_ema=0.1086 | lr=9.995760e-06 | tok/s=3089 | samp/s=22.16 | epoch=8.655
+[STEP   8100] train_loss_ema=0.1150 | lr=9.993078e-06 | tok/s=3132 | samp/s=21.97 | epoch=8.681
+[STEP   8125] train_loss_ema=0.1164 | lr=9.989742e-06 | tok/s=2999 | samp/s=21.90 | epoch=8.708
+[STEP   8150] train_loss_ema=0.1066 | lr=9.985753e-06 | tok/s=3105 | samp/s=22.90 | epoch=8.735
+[STEP   8175] train_loss_ema=0.1302 | lr=9.981112e-06 | tok/s=3044 | samp/s=22.00 | epoch=8.762
+[STEP   8200] train_loss_ema=0.1479 | lr=9.975818e-06 | tok/s=3014 | samp/s=21.62 | epoch=8.788
+[STEP   8225] train_loss_ema=0.1392 | lr=9.969874e-06 | tok/s=3135 | samp/s=22.46 | epoch=8.815
+[STEP   8250] train_loss_ema=0.1375 | lr=9.963279e-06 | tok/s=2977 | samp/s=21.72 | epoch=8.842
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-8250
+[PRUNE] Deleted old checkpoint /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-4250
+[STEP   8275] train_loss_ema=0.1605 | lr=9.956034e-06 | tok/s=2975 | samp/s=22.16 | epoch=8.869
+[STEP   8300] train_loss_ema=0.1582 | lr=9.948141e-06 | tok/s=3076 | samp/s=22.17 | epoch=8.896
+[STEP   8325] train_loss_ema=0.1515 | lr=9.939600e-06 | tok/s=3175 | samp/s=22.12 | epoch=8.922
+[STEP   8350] train_loss_ema=0.1615 | lr=9.930412e-06 | tok/s=3108 | samp/s=22.09 | epoch=8.949
+[STEP   8375] train_loss_ema=0.1693 | lr=9.920579e-06 | tok/s=2984 | samp/s=22.41 | epoch=8.976
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-8397
+[PRUNE] Deleted old checkpoint /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-4500
+[DEBUG] First batch fetched after 25177.7s
+[STEP   8400] train_loss_ema=0.1630 | lr=9.910102e-06 | tok/s=2953 | samp/s=21.94 | epoch=9.003
+[STEP   8425] train_loss_ema=0.1551 | lr=9.898983e-06 | tok/s=2988 | samp/s=22.39 | epoch=9.030
+[STEP   8450] train_loss_ema=0.1681 | lr=9.887222e-06 | tok/s=3047 | samp/s=22.75 | epoch=9.057
+[STEP   8475] train_loss_ema=0.1663 | lr=9.874821e-06 | tok/s=2991 | samp/s=21.79 | epoch=9.084
+[STEP   8500] train_loss_ema=0.1546 | lr=9.861783e-06 | tok/s=3059 | samp/s=22.09 | epoch=9.110
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-8500
+[PRUNE] Deleted old checkpoint /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-4665
+[EVAL step 8500] eval_loss=0.2421 (best=0.2311) 
+[STEP   8525] train_loss_ema=0.1491 | lr=9.848108e-06 | tok/s=1828 | samp/s=13.74 | epoch=9.137
+[STEP   8550] train_loss_ema=0.1505 | lr=9.833799e-06 | tok/s=3035 | samp/s=21.80 | epoch=9.164
+[STEP   8575] train_loss_ema=0.1514 | lr=9.818856e-06 | tok/s=3050 | samp/s=22.23 | epoch=9.191
+[STEP   8600] train_loss_ema=0.1698 | lr=9.803284e-06 | tok/s=3042 | samp/s=22.06 | epoch=9.217
+[STEP   8625] train_loss_ema=0.1582 | lr=9.787082e-06 | tok/s=3074 | samp/s=22.60 | epoch=9.244
+[STEP   8650] train_loss_ema=0.1456 | lr=9.770254e-06 | tok/s=3039 | samp/s=22.16 | epoch=9.271
+[STEP   8675] train_loss_ema=0.1379 | lr=9.752802e-06 | tok/s=3044 | samp/s=21.89 | epoch=9.298
+[STEP   8700] train_loss_ema=0.1286 | lr=9.734727e-06 | tok/s=3152 | samp/s=22.41 | epoch=9.325
+[STEP   8725] train_loss_ema=0.1392 | lr=9.716033e-06 | tok/s=3132 | samp/s=21.99 | epoch=9.351
+[STEP   8750] train_loss_ema=0.1489 | lr=9.696722e-06 | tok/s=3024 | samp/s=22.20 | epoch=9.378
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-8750
+[PRUNE] Deleted old checkpoint /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-4750
+[STEP   8775] train_loss_ema=0.1445 | lr=9.676795e-06 | tok/s=2935 | samp/s=21.48 | epoch=9.405
+[STEP   8800] train_loss_ema=0.1532 | lr=9.656257e-06 | tok/s=2997 | samp/s=21.64 | epoch=9.432
+[STEP   8825] train_loss_ema=0.1621 | lr=9.635109e-06 | tok/s=2990 | samp/s=22.05 | epoch=9.459
+[STEP   8850] train_loss_ema=0.1555 | lr=9.613355e-06 | tok/s=2860 | samp/s=20.63 | epoch=9.485
+[STEP   8875] train_loss_ema=0.1635 | lr=9.590997e-06 | tok/s=3056 | samp/s=21.48 | epoch=9.512
+[STEP   8900] train_loss_ema=0.1465 | lr=9.568037e-06 | tok/s=3139 | samp/s=22.24 | epoch=9.539
+[STEP   8925] train_loss_ema=0.1362 | lr=9.544480e-06 | tok/s=3118 | samp/s=22.70 | epoch=9.566
+[STEP   8950] train_loss_ema=0.1363 | lr=9.520329e-06 | tok/s=3061 | samp/s=22.59 | epoch=9.592
+[STEP   8975] train_loss_ema=0.1304 | lr=9.495585e-06 | tok/s=3180 | samp/s=22.68 | epoch=9.619
+[STEP   9000] train_loss_ema=0.1567 | lr=9.470253e-06 | tok/s=2999 | samp/s=21.90 | epoch=9.646
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-9000
+[PRUNE] Deleted old checkpoint /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-5000
+[EVAL step 9000] eval_loss=0.2325 (best=0.2311) 
+[EARLY-STOP] No improvement in 5 evals. Stopping at step 9000.
+[LOAD] Loaded BEST into memory.
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-9000
+[DONE] Training complete (early stop).

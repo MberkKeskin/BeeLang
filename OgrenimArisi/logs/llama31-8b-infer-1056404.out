@@ -1,0 +1,8 @@
+/arf/home/teknogrp6u3/miniforge3/envs/tf-training/bin/python
+Python 3.10.18
+PyTorch 2.8.0+cu128 CUDA 12.8 CUDA avail True
+[INFO] Loading base model: meta-llama/Llama-3.1-8B (device=cuda, dtype=torch.bfloat16, attn=sdpa)
+[INFO] LoRA root         : /arf/scratch/teknogrp6/llama31/finalfinalfinalfinal/inference_best
+[INFO] LoRA resolved     : /arf/scratch/teknogrp6/llama31/finalfinalfinalfinal/inference_best
+[INFO] LoRA pick strategy: no_checkpoints_found_used_root
+[INFO] Loading LoRA adapter…

@@ -1,0 +1,24 @@
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:05,  1.79s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:03<00:03,  1.68s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:04<00:01,  1.60s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:05<00:00,  1.11s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:05<00:00,  1.31s/it]
+Traceback (most recent call last):
+  File "/arf/home/teknogrp6u3/miniforge3/envs/tf-training/lib/python3.10/site-packages/peft/config.py", line 262, in _get_peft_type
+    config_file = hf_hub_download(
+  File "/arf/home/teknogrp6u3/miniforge3/envs/tf-training/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py", line 106, in _inner_fn
+    validate_repo_id(arg_value)
+  File "/arf/home/teknogrp6u3/miniforge3/envs/tf-training/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py", line 154, in validate_repo_id
+    raise HFValidationError(
+huggingface_hub.errors.HFValidationError: Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/arf/scratch/teknogrp6/llama31/out'. Use `repo_type` argument if needed.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/arf/scratch/teknogrp6/llama31/code/inference.py", line 489, in <module>
+    main()
+  File "/arf/scratch/teknogrp6/llama31/code/inference.py", line 371, in main
+    model, tok, resolved_lora, lora_step, lora_strategy = load_model_and_tokenizer(
+  File "/arf/scratch/teknogrp6/llama31/code/inference.py", line 181, in load_model_and_tokenizer
+    base = PeftModel.from_pretrained(base, resolved_lora, is_trainable=False)
+  File "/arf/home/teknogrp6u3/miniforge3/envs/tf-training/lib/python3.10/site-packages/peft/peft_model.py", line 440, in from_pretrained
+    PeftConfig._get_peft_type(
+  File "/arf/home/teknogrp6u3/miniforge3/envs/tf-training/lib/python3.10/site-packages/peft/config.py", line 268, in _get_peft_type
+    raise ValueError(f"Can't find '{CONFIG_NAME}' at '{model_id}'")
+ValueError: Can't find 'adapter_config.json' at '/arf/scratch/teknogrp6/llama31/out'

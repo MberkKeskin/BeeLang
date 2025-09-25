@@ -1,0 +1,24 @@
+/arf/home/teknogrp6u3/miniforge3/envs/tf-training/bin/python
+Python 3.10.18
+PyTorch 2.8.0+cu128 CUDA 12.8
+[DATA] Loaded 62886 samples from HF 'save_to_disk' at /arf/scratch/teknogrp6/llama31/data/tokenized.
+[INFO] Loading meta-llama/Llama-3.1-8B on cuda (dtype=torch.bfloat16)
+[PEFT] Enabled LoRA on modules: ['q_proj', 'k_proj', 'v_proj', 'o_proj', 'gate_proj', 'down_proj', 'up_proj'] (r=32, alpha=64)
+[AUTO] OOM at micro-batch=32, trying smaller…
+[AUTO] OOM at micro-batch=24, trying smaller…
+[AUTO] OOM at micro-batch=20, trying smaller…
+[AUTO] OOM at micro-batch=16, trying smaller…
+[AUTO] OOM at micro-batch=12, trying smaller…
+[AUTO] OOM at micro-batch=8, trying smaller…
+[AUTO] Fit micro-batch=4 (worst-case length 4096)
+[INFO] micro_batch_size=4, grad_accum=16, effective_bs=64
+[INFO] Starting training loop…
+[DEBUG] First batch fetched after 0.1s
+[STEP     25] train_loss_ema=2.5280 | lr=2.232143e-07 | tok/s=104 | samp/s=0.70 | epoch=0.002
+[STEP     50] train_loss_ema=2.4012 | lr=4.464286e-07 | tok/s=98 | samp/s=0.71 | epoch=0.003
+[STEP     75] train_loss_ema=2.2679 | lr=6.696429e-07 | tok/s=86 | samp/s=0.72 | epoch=0.005
+[STEP    100] train_loss_ema=2.2829 | lr=8.928571e-07 | tok/s=100 | samp/s=0.72 | epoch=0.007
+[STEP    125] train_loss_ema=2.2839 | lr=1.116071e-06 | tok/s=97 | samp/s=0.72 | epoch=0.008
+[OK] Saved to /arf/scratch/teknogrp6/llama31/checkpoints/checkpoint-125
+[STEP    150] train_loss_ema=2.2137 | lr=1.339286e-06 | tok/s=89 | samp/s=0.71 | epoch=0.010
+[STEP    175] train_loss_ema=2.1826 | lr=1.562500e-06 | tok/s=110 | samp/s=0.72 | epoch=0.012
